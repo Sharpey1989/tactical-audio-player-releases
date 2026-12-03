@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tactical Audio Player</title>
+<meta name="description" content="Documentos legales y de actualizaciones de Tactical Audio Player.">
+<style>
+  :root {
+    --bg: #0F1115;
+    --surface: #171A21;
+    --border: rgba(255, 255, 255, 0.08);
+    --accent: #22D3EE;
+    --text: #E8EAED;
+    --muted: #9AA3AD;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 48px 20px 72px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.65;
+    font-size: 16px;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  .tag {
+    font-family: ui-monospace, "SF Mono", Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    color: var(--accent);
+    margin: 0 0 12px;
+  }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 12px; letter-spacing: -0.02em; }
+  p.lead { color: var(--muted); margin: 0 0 32px; }
+  ul.links { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+  a.card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 18px 20px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    color: var(--text);
+    text-decoration: none;
+    transition: border-color 150ms ease, transform 150ms ease;
+  }
+  a.card:hover, a.card:focus-visible { border-color: var(--accent); transform: translateY(-1px); }
+  a.card span.arrow { color: var(--accent); font-size: 18px; }
+  a.card small { display: block; color: var(--muted); font-size: 13px; margin-top: 2px; }
+  footer { margin-top: 40px; color: var(--muted); font-size: 13px; }
+  footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <p class="tag">// TACTICAL AUDIO PLAYER</p>
+  <h1>Documentos de la app</h1>
+  <p class="lead">Condiciones de uso, política de privacidad y manifiesto de actualizaciones.</p>
+
+  <ul class="links">
+    <li>
+      <a class="card" href="terminos.html">
+        <span>Términos de uso<small>Qué puedes hacer con la app y qué queda de tu lado</small></span>
+        <span class="arrow">&rsaquo;</span>
+      </a>
+    </li>
+    <li>
+      <a class="card" href="privacidad.html">
+        <span>Política de privacidad<small>Qué datos se guardan y cuáles no salen del móvil</small></span>
+        <span class="arrow">&rsaquo;</span>
+      </a>
+    </li>
+    <li>
+      <a class="card" href="version.json">
+        <span>Manifiesto de versión<small>JSON que consulta la app para avisar de actualizaciones</small></span>
+        <span class="arrow">&rsaquo;</span>
+      </a>
+    </li>
+  </ul>
+
+  <footer>
+    Tactical Audio Player se distribuye como APK, fuera de Google Play.
+    Dudas o avisos: <a href="https://www.tiktok.com/@the.silent.expert">@the.silent.expert</a>.
+  </footer>
+</main>
+</body>
+</html>

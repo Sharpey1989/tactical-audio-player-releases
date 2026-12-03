@@ -1,0 +1,19 @@
+# Distribucion: solo artefactos, nada de codigo fuente.
+
+# Builds y caches
+build/
+.gradle/
+.kotlin/
+*.iml
+
+# Firmas (nunca)
+*.jks
+*.keystore
+keystore.properties
+
+# APKs sueltos: los binarios viven en Releases, no en el arbol
+*.apk
+
+# Sistema
+.DS_Store
+Thumbs.db

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad · Tactical Audio Player</title>
+<meta name="description" content="Qué datos guarda y qué datos no envía Tactical Audio Player.">
+<style>
+  :root {
+    --bg: #0F1115; --surface: #171A21; --border: rgba(255,255,255,0.08);
+    --accent: #22D3EE; --text: #E8EAED; --muted: #9AA3AD;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 48px 20px 72px; background: var(--bg); color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.7; font-size: 16px;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  .tag {
+    font-family: ui-monospace, "SF Mono", Consolas, monospace; font-size: 12px;
+    letter-spacing: 0.14em; color: var(--accent); margin: 0 0 12px;
+  }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.02em; }
+  h2 { font-size: 18px; margin: 36px 0 8px; color: var(--text); }
+  p, li { color: #C9CFD6; }
+  .meta { color: var(--muted); font-size: 13px; margin: 0 0 28px; }
+  ul { padding-left: 20px; }
+  li { margin: 6px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0 4px; font-size: 15px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; font-size: 13px; letter-spacing: 0.04em; text-transform: uppercase; }
+  a { color: var(--accent); }
+  a.back { display: inline-block; margin-top: 40px; font-size: 14px; text-decoration: none; }
+  hr { border: 0; border-top: 1px solid var(--border); margin: 32px 0; }
+  .note {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px 16px; margin: 16px 0; color: #C9CFD6; font-size: 15px;
+  }
+</style>
+</head>
+<body>
+<main>
+  <p class="tag">// TACTICAL AUDIO PLAYER</p>
+  <h1>Política de privacidad</h1>
+  <p class="meta">Última actualización: 2 de diciembre de 2026</p>
+
+  <p>
+    Tactical Audio Player funciona sin cuentas, sin registro y sin publicidad. La mayor
+    parte de lo que hace ocurre dentro de tu dispositivo. Esta página explica exactamente
+    qué se guarda y qué sale del teléfono.
+  </p>
+
+  <div class="note">
+    Resumen: tu biblioteca, tus listas y tu historial se quedan en el móvil. Solo se envían
+    eventos de uso anónimos, sin títulos, sin rutas de archivo y sin datos personales.
+  </div>
+
+  <h2>1. Datos que se guardan en tu dispositivo</h2>
+  <table>
+    <thead>
+      <tr><th>Dato</th><th>Para qué</th><th>Dónde</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Índice de la biblioteca (título, artista, álbum, duración, ruta)</td>
+        <td>Mostrar y buscar tus pistas</td>
+        <td>Base de datos local (Room)</td>
+      </tr>
+      <tr>
+        <td>Listas de reproducción y favoritos</td>
+        <td>Mantener tus listas entre sesiones</td>
+        <td>Base de datos local (Room)</td>
+      </tr>
+      <tr>
+        <td>Historial de escucha de los últimos 7 días</td>
+        <td>Pantalla de estadísticas</td>
+        <td>Base de datos local (Room)</td>
+      </tr>
+      <tr>
+        <td>Preferencias (tema, carpetas visibles, última pestaña)</td>
+        <td>Recordar tu configuración</td>
+        <td>DataStore / SharedPreferences</td>
+      </tr>
+      <tr>
+        <td>Archivos descargados y carátulas del widget</td>
+        <td>Reproducción sin conexión y widget</td>
+        <td>Almacenamiento del dispositivo</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>
+    Estos datos no se suben a ningún servidor. Si desinstalas la app o borras sus datos,
+    desaparecen con ella (salvo los archivos que hayas guardado en tus carpetas).
+  </p>
+
+  <h2>2. Estadísticas de uso</h2>
+  <p>
+    La app envía eventos agregados a Firebase Analytics (Google) para saber qué funciones
+    se usan. Son ocho eventos de producto, por ejemplo «se abrió la pantalla de ajustes»
+    o «se creó una lista». En ningún caso se incluyen títulos de canciones, nombres de
+    archivo, rutas, contactos ni identificadores personales.
+  </p>
+  <ul>
+    <li>Finalidad: mejorar la app. No hay perfilado publicitario.</li>
+    <li>Base legal: interés legítimo en mejorar el producto, con datos no identificativos.</li>
+    <li>
+      Puedes bloquear esta telemetría limitando el tráfico de la app desde los ajustes de
+      Android; la app seguirá funcionando con normalidad.
+    </li>
+  </ul>
+
+  <h2>3. Descargas desde plataformas de terceros</h2>
+  <p>
+    Cuando buscas o descargas contenido, la app consulta servicios de terceros (por
+    ejemplo, YouTube). Esas consultas salen a Internet con tu conexión y quedan sujetas a
+    las políticas de dichos servicios. La app no comparte con ellos tu biblioteca ni tus
+    listas.
+  </p>
+
+  <h2>4. Permisos y para qué se usan</h2>
+  <ul>
+    <li><strong>Almacenamiento:</strong> leer tu música y guardar las descargas.</li>
+    <li><strong>Notificaciones:</strong> mostrar el reproductor y el progreso de descarga.</li>
+    <li><strong>Servicio en primer plano:</strong> seguir reproduciendo con la pantalla apagada.</li>
+    <li><strong>Internet:</strong> buscar y descargar contenido, y enviar las estadísticas.</li>
+  </ul>
+
+  <h2>5. Menores</h2>
+  <p>
+    La app no está dirigida a menores de 13 años y no recopila datos personales de ningún
+    usuario.
+  </p>
+
+  <h2>6. Tus derechos</h2>
+  <p>
+    Como no hay cuentas ni datos personales almacenados en servidores propios, el control
+    es directo: puedes borrar los datos locales desde Ajustes de Android &rsaquo; Aplicaciones
+    &rsaquo; Tactical Audio Player &rsaquo; Almacenamiento. Para cualquier consulta sobre la
+    telemetría puedes escribir a
+    <a href="https://www.tiktok.com/@the.silent.expert">@the.silent.expert</a>.
+  </p>
+
+  <h2>7. Cambios en esta política</h2>
+  <p>
+    Si cambia el tratamiento de datos, se actualizará esta página y la fecha del
+    encabezado. La versión vigente es siempre la publicada aquí.
+  </p>
+
+  <hr>
+  <a class="back" href="index.html">&larr; Volver</a>
+</main>
+</body>
+</html>
